@@ -1,7 +1,15 @@
 [project]
-name = "directorio-aprendices-json"
+name = "directorio_aprendices_json"
 version = "0.1.0"
-description = "Add your description here"
-readme = "README.md"
-requires-python = ">=3.13"
-dependencies = []
+description = "Directorio de aprendices gestionado en JSON"
+authors = [
+    { name = "Andres Felipe Gonzalez Pedraza" }
+]
+requires-python = ">=3.8"
+dependencies = [
+    "rich>=13.0.0",
+    "pytest>=7.0.0"
+]
+
+[tool.pytest.ini_options]
+python_files = "test/test_*.py"

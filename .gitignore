@@ -59,3 +59,16 @@ pytest-report.html
 
 # Caché de Ruff
 .ruff_cache/
+
+# Entorno virtual
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos de pruebas
+test_aprendices.json
+
+# Archivos de configuración de uv
+.uv/
